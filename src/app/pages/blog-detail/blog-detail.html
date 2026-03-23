@@ -1,0 +1,11 @@
+<section *ngIf="!loading && blog" class="max-w-3xl mx-auto py-16 px-4">
+  <h1 class="text-4xl font-bold mb-6">{{ blog.title }}</h1>
+  <p class="text-gray-700 leading-relaxed">{{ blog.body }}</p>
+  <a routerLink="/blog" class="text-indigo-600 mt-6 inline-block hover:underline">
+    ← Back to Blog
+  </a>
+</section>
+
+<section *ngIf="loading" class="text-center py-16">
+  <p>Loading...</p>
+</section>

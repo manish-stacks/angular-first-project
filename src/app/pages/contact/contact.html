@@ -1,0 +1,20 @@
+<section class="max-w-4xl mx-auto py-16 px-4">
+  <h1 class="text-4xl font-bold text-center mb-10">Contact Us</h1>
+
+  <form class="grid gap-6" (ngSubmit)="submitForm()">
+
+    <input type="text" [(ngModel)]="formData.name" name="name" placeholder="Your Name"
+      class="border p-3 rounded-lg w-full focus:outline-indigo-500" />
+
+    <input type="email" [(ngModel)]="formData.email" name="email" placeholder="Your Email"
+      class="border p-3 rounded-lg w-full focus:outline-indigo-500" />
+
+    <textarea [(ngModel)]="formData.message" name="message" placeholder="Your Message" rows="5"
+      class="border p-3 rounded-lg w-full focus:outline-indigo-500"></textarea>
+
+    <button class="bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700">
+      Send Message
+    </button>
+
+  </form>
+</section>
